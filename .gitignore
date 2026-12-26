@@ -29,6 +29,9 @@ Thumbs.db
 *.fcd.xml
 *.xml.gz
 
+# Keep the original SUMO road network in Git
+!simulation/network/osm.net.xml.gz
+
 # Environment variables
 .env
 .env.*
